@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rogerio Honorio - Estudante de Tecnologia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- CABEÇALHO -->
+  <header class="cabecalho">
+    <div class="container cabecalho-conteudo">
+      <a href="#home" class="logo">Rogerio<span>_Honorio</span></a>
+
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav>
+        <ul class="menu" id="menu">
+          <li><a href="#home" class="ativo">Home</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#servicos">Áreas</a></li>
+          <li><a href="#portfolio">Portfólio</a></li>
+          <li><a href="#contato">Contato <i class="fa-brands fa-whatsapp"></i></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container hero-conteudo">
+        <div class="hero-texto">
+          <h3>Olá, me chamo</h3>
+          <h1>Rogerio Honorio</h1>
+          <h2>E sou <span class="habilidades"></span></h2>
+          <p>
+            Estudante de Tecnologia na Faculdade Impacta, com foco em banco de dados, BI e
+            segurança em nuvem. Aprendo na prática com projetos em equipe e busco
+            oportunidades para crescer na área.
+          </p>
+
+          <div class="redes">
+            <a href="https://www.instagram.com/__junnior._" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://github.com/RogerioStudent" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/rog%C3%A9rio-hon%C3%B3rio-da-silva-064218274" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          </div>
+
+          <a href="#" class="botao">Download CV</a>
+        </div>
+
+        <div class="moldura hero-imagem">
+          <div class="brilho"><div class="hexagono"></div></div>
+          <img src="img/foto.png" alt="Foto de Rogerio Honorio">
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="sobre">
+      <div class="container sobre-conteudo">
+        <div class="moldura pequena sobre-imagem">
+          <div class="brilho"><div class="hexagono"></div></div>
+          <img src="img/foto.png" alt="Foto de Rogerio Honorio">
+        </div>
+
+        <div class="sobre-texto">
+          <h2>Sobre <span>mim</span></h2>
+          <h3>Estudante de Tecnologia</h3>
+          <p>
+            Sou o Rogério, estudante de Tecnologia na Faculdade Impacta. Estudo bancos de
+            dados relacionais e NoSQL, segurança em nuvem, Business Intelligence e
+            estatística, e participo de projetos acadêmicos em equipe.
+          </p>
+          <a href="#" class="botao">Saiba Mais</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos" class="servicos">
+      <div class="container">
+        <h2 class="titulo-secao">Minhas <span>Áreas</span></h2>
+
+        <div class="cards">
+          <div class="card">
+            <i class="fa-solid fa-database icone"></i>
+            <h3>Banco de Dados</h3>
+          </div>
+          <div class="card">
+            <i class="fa-solid fa-chart-line icone"></i>
+            <h3>Business Intelligence</h3>
+          </div>
+          <div class="card">
+            <i class="fa-solid fa-cloud icone"></i>
+            <h3>Segurança em Nuvem</h3>
+          </div>
+          <div class="card">
+            <i class="fa-solid fa-code icone"></i>
+            <h3>Front-end</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFÓLIO -->
+    <section id="portfolio" class="portfolio">
+      <div class="container">
+        <h2 class="titulo-secao">Meu <span>Portfólio</span></h2>
+
+        <div class="projetos">
+          <article class="projeto">
+            <div class="projeto-capa"><img src="img/aprende.png" alt="Capa do projeto Aprende+"></div>
+            <div class="projeto-info">
+              <h3>Aprende+</h3>
+              <p>Plataforma de apoio aos estudos alinhada aos ODS 4 e 10. Projeto em equipe, onde atuo como Scrum Master.</p>
+              <a href="#" class="projeto-link">Ver projeto</a>
+            </div>
+          </article>
+
+          <article class="projeto">
+            <div class="projeto-capa"><img src="img/bi-eleitoral.png" alt="Capa do projeto BI Eleitoral"></div>
+            <div class="projeto-info">
+              <h3>BI Eleitoral</h3>
+              <p>Análise de dados abertos de votação do TSE em Business Intelligence, feita pela equipe DevLivery.</p>
+              <a href="#" class="projeto-link">Ver projeto</a>
+            </div>
+          </article>
+
+          <article class="projeto">
+            <div class="projeto-capa"><img src="img/sabor-local.png" alt="Capa do projeto Sabor Local"></div>
+            <div class="projeto-info">
+              <h3>Sabor Local</h3>
+              <p>Landing page de um restaurante de comida mineira, em HTML e CSS, a partir de um layout do Figma.</p>
+              <a href="#" class="projeto-link">Ver projeto</a>
+            </div>
+          </article>
+
+          <article class="projeto">
+            <div class="projeto-capa"><img src="img/visualg.png" alt="Capa dos exercícios Visualg em JavaScript"></div>
+            <div class="projeto-info">
+              <h3>Exercícios Visualg em JS</h3>
+              <p>Os exercícios 1 a 48 do Visualg resolvidos em JavaScript com Node.</p>
+              <a href="#" class="projeto-link">Ver projeto</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- RODAPÉ / CONTATO -->
+  <footer id="contato" class="rodape">
+    <p>Copyright © 2026 Rogerio Honorio - Todos os direitos reservados</p>
+  </footer>
+
+  <script src="https://kit.fontawesome.com/ae60c296d8.js" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/scrollreveal@4.0.9/dist/scrollreveal.min.js"></script>
+  <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
